@@ -8,7 +8,7 @@ Engineer · Hardware, Software & Systems
 [Writing](https://loke.sh/blog/) · [Newsletter](https://loke.sh/blog/newsletter/) · [PGP Key](https://loke.sh/pgp/) · [X/twitter](https://x.com/lokedotsh)
 
 [I'm](https://loke.sh/about/) a software engineer getting deeper into **hardware, embedded systems, and low-level engineering**.<br/>
-Apart from this, I am also building [Navikarana Labs](https://navikarana.io) as an independent **research & engineering** effort.
+Apart from this, I am also building [Arokrit Labs](https://arokrit.org) as an independent **research & engineering** effort.
 
 ### Active projects
 
